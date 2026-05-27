@@ -59,7 +59,7 @@ services:
     - backnet
     depends_on:
     - elasticsearch
-
+ 
   kibana:
     image: docker.elastic.co/kibana/kibana:8.6.0
     environment:
